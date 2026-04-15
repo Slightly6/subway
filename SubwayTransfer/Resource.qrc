@@ -1,0 +1,42 @@
+<RCC>
+    <qresource prefix="/">
+        <file>data/demo.txt</file>
+        <file>data/outLine.txt</file>
+        <file>html/helpAddByText.html</file>
+        <file>html/helpAddConnection.html</file>
+        <file>html/helpAddLine.html</file>
+        <file>html/helpAddStation.html</file>
+        <file>html/helpTransfer.html</file>
+        <file>html/helpWatch.html</file>
+        <file>icon/add.png</file>
+        <file>icon/add_.png</file>
+        <file>icon/adds.png</file>
+        <file>icon/all.png</file>
+        <file>icon/around-mouse-icon.png</file>
+        <file>icon/category_icon_shrink.png</file>
+        <file>icon/connect.png</file>
+        <file>icon/enlarge.png</file>
+        <file>icon/enlarge_.png</file>
+        <file>icon/file-add.png</file>
+        <file>icon/help.png</file>
+        <file>icon/help_.png</file>
+        <file>icon/icon_station.png</file>
+        <file>icon/map.png</file>
+        <file>icon/map_start+end.png</file>
+        <file>icon/metro-shanghai.png</file>
+        <file>icon/mouse.png</file>
+        <file>icon/qt.png</file>
+        <file>icon/query.png</file>
+        <file>icon/query_.png</file>
+        <file>icon/rConnect.png</file>
+        <file>icon/shrink.png</file>
+        <file>icon/splash.png</file>
+        <file>icon/station.png</file>
+        <file>icon/subway.png</file>
+        <file>icon/subway-entity.png</file>
+        <file>icon/text.png</file>
+        <file>icon/text_.png</file>
+        <file>icon/xiao.png</file>
+        <file>icon/缩小.png</file>
+    </qresource>
+</RCC>
